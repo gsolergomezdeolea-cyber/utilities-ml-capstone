@@ -1,0 +1,4 @@
+ticker,date,raw_return,replaced_by,reason
+PPC.AT,2017-06-19,-0.40992162663565634,0.0006863150140272722,"Spin-off of ADMIE (IPTO) shares to PPC shareholders, 1:1"
+PNN.L,2021-07-05,-0.30367731830792455,0.001696848463551781,355p special dividend with 2-for-3 share consolidation
+ORSTED.CO,2025-09-08,-0.44909669740069746,-0.0007829645057389478,"DKK 60bn rights issue, adjustment applied on the wrong date"

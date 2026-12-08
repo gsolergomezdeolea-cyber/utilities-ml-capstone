@@ -1,0 +1,43 @@
+ticker,name,first,last,years,gaps_pct,med_value_m,status,country,subsector
+IBE.MC,Iberdrola,2000-01-03,2026-12-03,26.9,0.6,164.6,OK,ES,Integrated
+ELE.MC,Endesa,2000-01-03,2026-12-03,26.9,0.6,26.1,OK,ES,Integrated
+NTGY.MC,Naturgy,2000-01-03,2026-12-03,26.9,0.6,34.9,OK,ES,Integrated/Gas
+RED.MC,Redeia,2000-01-03,2026-12-03,26.9,0.6,17.5,OK,ES,Regulated networks
+ENG.MC,Enagas,2002-06-26,2026-12-03,24.4,0.7,14.3,OK,ES,Regulated networks
+ANE.MC,Acciona Energia,2021-07-02,2026-12-03,5.4,0.4,4.5,OK,ES,Renewables
+SLR.MC,Solaria,2007-06-19,2026-12-03,19.5,0.7,16.8,OK,ES,Renewables
+GRE.MC,Grenergy,2015-07-08,2026-12-03,11.4,0.4,4.7,OK,ES,Renewables
+EDP.LS,EDP,2000-01-03,2026-12-03,26.9,0.4,36.2,OK,PT,Integrated
+EDPR.LS,EDP Renovaveis,2008-06-04,2026-12-03,18.5,0.4,11.9,OK,PT,Renewables
+RENE.LS,REN,2007-07-10,2026-12-03,19.4,0.5,2.1,OK,PT,Regulated networks
+ENEL.MI,Enel,2000-01-03,2026-12-03,26.9,1.1,174.3,OK,IT,Integrated
+A2A.MI,A2A,2000-01-03,2026-12-03,26.9,1.1,19.2,OK,IT,Multi-utility
+HER.MI,Hera,2003-03-28,2026-12-03,23.7,1.2,10.6,OK,IT,Multi-utility
+IRE.MI,Iren,2000-01-03,2026-12-03,26.9,1.1,3.0,OK,IT,Multi-utility
+ACE.MI,Acea,2000-01-03,2026-12-03,26.9,1.1,2.7,OK,IT,Multi-utility
+TRN.MI,Terna,2004-06-23,2026-12-03,22.4,1.3,32.9,OK,IT,Regulated networks
+SRG.MI,Snam,2001-12-06,2026-12-03,25.0,1.2,32.2,OK,IT,Regulated networks
+IG.MI,Italgas,2016-11-07,2026-12-03,10.1,1.1,22.4,OK,IT,Regulated networks
+ERG.MI,ERG,2000-01-03,2026-12-03,26.9,1.1,4.9,OK,IT,Renewables
+ENGI.PA,Engie,2000-01-03,2026-12-03,26.9,0.5,92.7,OK,FR,Integrated
+VIE.PA,Veolia,2000-07-20,2026-12-03,26.4,0.5,53.1,OK,FR,Water/Waste
+NEOEN.PA,Neoen,,,,,,NO DATA,FR,Renewables
+ELI.BR,Elia,2005-06-20,2026-12-03,21.5,0.6,11.9,OK,BE,Regulated networks
+EOAN.DE,E.ON,2000-01-03,2026-12-03,26.9,1.0,65.5,OK,DE,Networks/Retail
+RWE.DE,RWE,2000-01-03,2026-12-03,26.9,1.0,74.9,OK,DE,Generation
+EBK.DE,EnBW,2000-01-03,2026-12-03,26.9,1.0,0.0,OK,DE,Integrated
+UN01.DE,Uniper,,,,,,NO DATA,DE,Generation/Gas
+VER.VI,Verbund,2000-01-03,2026-12-03,26.9,2.1,8.0,OK,AT,Generation (hydro)
+EVN.VI,EVN,2000-01-03,2026-12-03,26.9,2.1,1.1,OK,AT,Integrated
+BKW.SW,BKW,2011-12-12,2026-12-03,15.0,2.3,7.8,OK,CH,Integrated
+SSE.L,SSE,2000-01-03,2026-12-03,26.9,1.5,65.1,OK,UK,Integrated
+NG.L,National Grid,2000-01-03,2026-12-03,26.9,1.5,114.0,OK,UK,Regulated networks
+CNA.L,Centrica,2000-01-03,2026-12-03,26.9,1.5,23.7,OK,UK,Gas/Retail
+UU.L,United Utilities,2000-01-03,2026-12-03,26.9,1.5,19.1,OK,UK,Water
+SVT.L,Severn Trent,2000-01-03,2026-12-03,26.9,1.5,16.0,OK,UK,Water
+PNN.L,Pennon,2000-01-03,2026-12-03,26.9,1.5,6.2,OK,UK,Water
+DRX.L,Drax,2005-12-15,2026-12-03,21.0,1.9,6.8,OK,UK,Generation
+FORTUM.HE,Fortum,2000-01-03,2026-12-03,26.9,1.7,19.9,OK,FI,Generation
+ORSTED.CO,Orsted,2016-06-09,2026-12-03,10.5,2.5,177.7,OK,DK,Renewables
+CEZ.PR,CEZ,2000-01-05,2026-12-03,26.9,1.9,123.8,OK,CZ,Integrated
+PPC.AT,PPC,2001-12-12,2026-12-03,25.0,2.5,16.1,OK,GR,Integrated

@@ -1,0 +1,12 @@
+# Versions used to produce the results in the paper (Python 3.13).
+# The code also runs on the Google Colab defaults (pandas 2.2+, Python 3.11+).
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+xgboost>=2.0
+shap>=0.45
+scipy>=1.11
+matplotlib>=3.8
+# only needed to download a fresh copy of the data (scripts/download_data.py)
+yfinance
+requests

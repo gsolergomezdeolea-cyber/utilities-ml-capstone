@@ -1,0 +1,57 @@
+{
+  "rf": "3m Euribor",
+  "n_universe": 39,
+  "n_excluded": 3,
+  "eligible_min": 26,
+  "eligible_max": 39,
+  "eligible_mean": 33.4,
+  "panel_obs": 7899,
+  "oos_obs": 5942,
+  "oos_months": 178,
+  "n_features_generic": 9,
+  "n_features_sector": 26,
+  "placebo_p95": 0.02238636824942042,
+  "placebo_p5": -0.02282960465798712,
+  "sensitivities_2014_2026": {
+    "beta_rates": {
+      "Generation": -0.0107,
+      "Integrated": -0.042,
+      "Multi-utility": -0.0607,
+      "Networks": -0.0703,
+      "Renewables": -0.0554,
+      "Water": -0.0842
+    },
+    "beta_brent": {
+      "Generation": 0.0769,
+      "Integrated": -0.0195,
+      "Multi-utility": -0.0314,
+      "Networks": -0.0239,
+      "Renewables": -0.0067,
+      "Water": -0.0449
+    },
+    "beta_carbon": {
+      "Generation": 0.0913,
+      "Integrated": 0.015,
+      "Multi-utility": 0.0158,
+      "Networks": -0.0061,
+      "Renewables": 0.0574,
+      "Water": 0.0107
+    }
+  },
+  "cumulative_vs_1N": {
+    "Momentum 12-1": 0.453,
+    "OLS (generic)": -0.0705,
+    "Ridge (generic)": 0.119,
+    "Random forest (generic)": 0.0964,
+    "XGBoost (generic)": -0.0311,
+    "Neural net (MLP) (generic)": -0.1227,
+    "ML ensemble (generic)": 0.1296,
+    "OLS (sector)": -0.1587,
+    "Ridge (sector)": -0.0086,
+    "Random forest (sector)": -0.2539,
+    "XGBoost (sector)": -0.2365,
+    "Neural net (MLP) (sector)": -0.3987,
+    "ML ensemble (sector)": -0.2582,
+    "1/N benchmark": 0.0
+  }
+}
